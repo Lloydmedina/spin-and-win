@@ -47,20 +47,20 @@ const ParticipantManager = ({
     setParticipants(participants.filter(p => p.id !== id))
   }
 
-  const addSampleParticipants = () => {
-    const sampleNames = [
-      'Alice Johnson', 'Bob Smith', 'Charlie Brown', 'Diana Prince', 
-      'Edward King', 'Fiona Green', 'George Wilson', 'Hannah Davis',
-      'Ian Miller', 'Julia Adams'
-    ]
+  // const addSampleParticipants = () => {
+  //   const sampleNames = [
+  //     'Alice Johnson', 'Bob Smith', 'Charlie Brown', 'Diana Prince', 
+  //     'Edward King', 'Fiona Green', 'George Wilson', 'Hannah Davis',
+  //     'Ian Miller', 'Julia Adams'
+  //   ]
     
-    const newParticipants: Participant[] = sampleNames.map(name => ({
-      id: `${Date.now()}-${Math.random()}`,
-      name
-    }))
+  //   const newParticipants: Participant[] = sampleNames.map(name => ({
+  //     id: `${Date.now()}-${Math.random()}`,
+  //     name
+  //   }))
     
-    setParticipants([...participants, ...newParticipants])
-  }
+  //   setParticipants([...participants, ...newParticipants])
+  // }
 
   const clearAll = () => {
     setParticipants([])
