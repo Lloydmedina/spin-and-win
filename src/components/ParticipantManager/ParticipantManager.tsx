@@ -47,21 +47,6 @@ const ParticipantManager = ({
     setParticipants(participants.filter(p => p.id !== id))
   }
 
-  const addSampleParticipants = () => {
-    const sampleNames = [
-      'Alice Johnson', 'Bob Smith', 'Charlie Brown', 'Diana Prince', 
-      'Edward King', 'Fiona Green', 'George Wilson', 'Hannah Davis',
-      'Ian Miller', 'Julia Adams'
-    ]
-    
-    const newParticipants: Participant[] = sampleNames.map(name => ({
-      id: `${Date.now()}-${Math.random()}`,
-      name
-    }))
-    
-    setParticipants([...participants, ...newParticipants])
-  }
-
   const clearAll = () => {
     setParticipants([])
   }
@@ -134,13 +119,6 @@ const ParticipantManager = ({
             disabled={!bulkText.trim()}
           >
             Add All
-          </button>
-          <button 
-            onClick={addSampleParticipants}
-            className="text-sm bg-gray-500 text-white px-3 py-2 rounded hover:bg-gray-600"
-            disabled={participants.length > 0}
-          >
-            Add Samples
           </button>
         </div>
       </div>
