@@ -135,12 +135,6 @@ const ParticipantManager = ({
           >
             Add All
           </button>
-          <button 
-            onClick={addSampleParticipants}
-            className="text-sm bg-gray-500 text-white px-3 py-2 rounded hover:bg-gray-600"
-          >
-            Add Samples
-          </button>
         </div>
       </div>
 
